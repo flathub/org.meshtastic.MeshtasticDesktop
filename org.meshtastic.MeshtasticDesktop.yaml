@@ -31,9 +31,9 @@ modules:
     sources:
       - type: file
         url: |-
-          https://cache-redirector.jetbrains.com/intellij-jbr/jbr_jcef-25.0.5.1-linux-x64-b635.102.tar.gz
+          https://cache-redirector.jetbrains.com/intellij-jbr/jbr_jcef-25.0.5.1-linux-x64-b635.117.tar.gz
         sha512: |-
-          cf4c646b2049ffb1b1ab8b295a69cbb25b42eabbab070e6cd365c9e241b28190d8943b4ab27178777bd3dac64f24efe4c0a265e117ec865a98e31df215417175
+          205e33c4164bf72c10311677df3d4e9269cc14276031d14ee40497d649df0312502478d9f943c6f9686099fe113683ae4d9a69f6f099f2c2a2cc208ec1de7b4f
         only-arches:
           - x86_64
         x-checker-data:
@@ -50,9 +50,9 @@ modules:
             .[] | select(.tag_name == $tag) | .body | [scan("https://cache-redirector[.]jetbrains[.]com/intellij-jbr/jbr_jcef-[0-9.]+-linux-x64-b[0-9.]+[.]tar[.]gz")] | first
       - type: file
         url: |-
-          https://cache-redirector.jetbrains.com/intellij-jbr/jbr_jcef-25.0.5.1-linux-aarch64-b635.102.tar.gz
+          https://cache-redirector.jetbrains.com/intellij-jbr/jbr_jcef-25.0.5.1-linux-aarch64-b635.117.tar.gz
         sha512: |-
-          fde937b99093869eab3cfc03c37aa0f57e8909c8b14e0bb35fe674261862011392ae4311c6500dc62de1ca6ef9da999882f03cefe535d63b4c6658de9272dfa9
+          5bc53a9184c1014253223feb2adfbcc05e3b413b83c0fcb6b826e37347f6f0801246620aa43a568cb6947bf320fbe0e63356fc53dc3111e8c5d2fc9e8ce68aaa
         only-arches:
           - aarch64
         x-checker-data:
